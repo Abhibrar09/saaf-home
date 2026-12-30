@@ -1,0 +1,10 @@
+{
+  "name": "saaf-home-launcher",
+  "version": "4.0.1",
+  "description": "Apple TV style launcher for TizenBrew",
+  "packageType": "app",
+  "appName": "Saaf Home",
+  "appPath": "index.html",
+  "serviceFile": "service.js",
+  "keys": []
+}
